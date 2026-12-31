@@ -1,0 +1,39 @@
+The voice of Tuku that can be downloaded is made with work of other people. They do not stand behind this app.
+
+VOICES
+
+indic-tiny-tts, Bengali and English, by Sulabh Katiyar (https://huggingface.co/sulabhkatiyar). Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/. Changes: the weights were made smaller, and the voices are played a little higher, at their own speed and equally loud.
+
+Bengali was taught with the Rasa dataset by AI4Bharat (https://huggingface.co/datasets/ai4bharat/Rasa). Creative Commons Attribution 4.0 International.
+
+English was taught with the LIMMITS 2024 challenge corpus of the SYSPIN project, © Indian Institute of Science, Bangalore, SPIRE Lab. Creative Commons Attribution 4.0 International, through the SYSPIN Dataset Terms of Use.
+
+SOUND
+
+Vocos, Copyright (c) 2023 Charactr Inc. Changes: the weights were made smaller.
+
+Matcha-TTS, Copyright (c) 2023 Shivam Mehta.
+
+indic-tiny-tts, the program, Copyright (c) 2026 Sulabh Katiyar.
+
+ONNX Runtime, Copyright (c) Microsoft Corporation.
+
+These four have the MIT License:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
